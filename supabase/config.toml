@@ -1,16 +1,34 @@
-project_id = "npwvoaizxzxphifzsadd"
+project_id = "iaqzemamxjpdqvxcreil"
 
 [functions.execute-flash-loan]
-verify_jwt = false
+verify_jwt = true
 
 [functions.gasless-relay]
-verify_jwt = false
+verify_jwt = true
 
 [functions.scan-opportunities]
-verify_jwt = false
+verify_jwt = true
 
 [functions.rebalance-positions]
-verify_jwt = false
+verify_jwt = true
 
 [functions.deploy-contracts]
-verify_jwt = false
+verify_jwt = true
+
+[functions.embedded-wallet]
+verify_jwt = true
+
+[functions.check-gas-pool]
+verify_jwt = true
+
+[functions.track-ad-view]
+verify_jwt = true
+
+[functions.track-tap-earn]
+verify_jwt = true
+
+[functions.wallet-assistant]
+verify_jwt = true
+
+[functions.track-tap-earn]
+verify_jwt = true
