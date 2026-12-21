@@ -29,6 +29,3 @@ verify_jwt = true
 
 [functions.wallet-assistant]
 verify_jwt = true
-
-[functions.track-tap-earn]
-verify_jwt = true
